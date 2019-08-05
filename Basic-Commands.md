@@ -1,4 +1,4 @@
-* **addSaying**
+* **[addSaying](https://github.com/AnActualEmerald/Just-Monika/wiki/addSaying)**
 * **bigmoji**
 * **custom**
 * **feelsBadMan**

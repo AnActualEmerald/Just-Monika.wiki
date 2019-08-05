@@ -1,0 +1,14 @@
+* **addSaying**
+* **bigmoji**
+* **custom**
+* **feelsBadMan**
+* **help**
+* **kick**
+* **msgCount**
+* **nice**
+* **nom**
+* **monika**
+* **space**
+* **poll**
+* **booksearch**
+* **authorsearch**

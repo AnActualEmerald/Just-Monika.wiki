@@ -13,9 +13,9 @@
 4. `list`: lists all of the custom commands the bot currently has.
 
 **Examples:**
-* s!cc add helloThere General Kenobi!
+* `s!cc add helloThere General Kenobi!
 * s!cc edit helloThere You are a bold one!
 * s!cc remove helloThere
-* s!cc list
+* s!cc list`
 
 
